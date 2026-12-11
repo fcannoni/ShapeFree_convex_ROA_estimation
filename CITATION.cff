@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the paper below."
+title: "ShapeFree_convex_ROA_estimation"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/fcannoni/ShapeFree_convex_ROA_estimation"
+authors:
+  - family-names: Cannoni
+    given-names: Francesco
+    orcid: "https://orcid.org/0009-0000-4208-8862"
+    affiliation: "University of Pisa"
+preferred-citation:
+  type: article
+  title: "Shape-Free and Convex Steps for Estimating the Region of Attraction via Sum-of-Squares Optimization"
+  authors:
+    - family-names: Cannoni
+      given-names: Francesco
+    - family-names: Pierallini
+      given-names: Michele
+    - family-names: Angelini
+      given-names: Franco
+    - family-names: Garabini
+      given-names: Manolo
+  journal: "ISA Transactions"
+  status: submitted
+  year: 2026

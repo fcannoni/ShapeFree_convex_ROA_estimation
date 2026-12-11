@@ -1,0 +1,144 @@
+{
+ "tolerance_stop": {},
+ "stop": "level_step_failed",
+ "variant": "CS",
+ "config": {
+  "constraints": 0,
+  "degV": 6,
+  "degs": 4,
+  "D": [
+   1.0,
+   1.0
+  ],
+  "coords": "z = x ./ D",
+  "system": "ex52",
+  "extent": [
+   3.498985908365504,
+   9.710438709974783
+  ],
+  "n": 2
+ },
+ "settings": {
+  "V0_scale": 10.0,
+  "mu": -0.5,
+  "threads": 4,
+  "eps_mode": "matched",
+  "kappa": 0.05,
+  "relgap": 0.0001,
+  "EPSW": 1.0,
+  "backoff": 0.0,
+  "pfeas": 1.0e-6,
+  "chordal": false,
+  "N_iter": 200000,
+  "bis_tol": 0.001,
+  "normalize": true,
+  "dfeas": 1.0e-6,
+  "box": 3.0,
+  "shape_scale": 10.0,
+  "eta": 0.01,
+  "bis_hi": 10.0,
+  "vupdate_dual": false,
+  "beta_lo": 0.0,
+  "beta_hi": 10.0,
+  "ELL": 1.0e-6,
+  "mosek_extra": true,
+  "N_final": 4000000,
+  "EPS1": 1.0e-6,
+  "kmax": 30,
+  "seed": 1234,
+  "stop_rule": "fixed",
+  "bis_lo": 0.0
+ },
+ "code_sha256": {
+  "settings_v3.jl": "7828b9dd7e5f8c2945a020de7c5f95dc8b744db41ec00dd563cd2f05d3784610",
+  "run_v3.jl": "2b26f0f21a4c869e211fe47df0bce74ceadec91beddc0bbfb053d5d4cb4d1756",
+  "scaling_rule.py": "3e3c30cf046d5069fe99732e5de7a0c307c16a6413693a843807ddcc6e6e5415",
+  "scalings.json": "823483ad4ee31d673e3b93e9d9cb5536220ce6305d3db6f03fb99e039b5dec21",
+  "ablation_lib.jl": "dce7256f376a23455fe6ce4c1e9ce3b8d3fd7cf6cfb8bdf333ff2f0bb8d18df7"
+ },
+ "total_time": 0.134492779,
+ "V0": {
+  "exp": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "coef": [
+   0.06250825633383009,
+   0.12501651266766017,
+   0.31254128166915046
+  ]
+ },
+ "iters": [
+  {
+   "mult_time": 0.001641438,
+   "vol": 24.81334528338565,
+   "level_status": "OPTIMAL",
+   "gram_mineig": 7.466596346460263e-7,
+   "gram_resid": 6.49563512616913e-7,
+   "k": 0,
+   "beta": 3.055419921875,
+   "vupdate_time": 0.005995067,
+   "status_tally": {
+    "OPTIMAL": 1
+   },
+   "gamma": 1.0001298422722151,
+   "beta_time": 0.059852604,
+   "vupdate_status": "OPTIMAL",
+   "level_nsolves": 1,
+   "level_time": 0.001979581,
+   "level_ok": true
+  },
+  {
+   "level_status": "OPTIMAL/mult:SLOW_PROGRESS",
+   "status_tally": {
+    "OPTIMAL": 1
+   },
+   "k": 1,
+   "gram_mineig": 2.186972811033799e-7,
+   "gamma": 1.1768444636876514,
+   "level_nsolves": 1,
+   "level_time": 0.00458522,
+   "level_ok": false,
+   "mult_time": 0.01448834,
+   "gram_resid": 2.47819996419818e-6
+  }
+ ],
+ "final": {
+  "vol": 24.81334528338565,
+  "maxabs_inside": 4.466703664734973,
+  "k": 0,
+  "gamma": 1.0001298422722151,
+  "se": 0.18670800145104963,
+  "V": {
+   "exp": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "coef": [
+    0.06250825633383009,
+    0.12501651266766017,
+    0.31254128166915046
+   ]
+  }
+ }
+}

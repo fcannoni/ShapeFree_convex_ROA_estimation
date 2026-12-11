@@ -1,0 +1,45 @@
+ex51_V6_s2_CF.json               INVALID npts= 355222 frac(LfV>=0)=0.0000 maxLfV=-5.37e-05  frac_outside_exact=0.0339 edge=0.013  [estimate reaches the test box: enlarge the box]
+ex51_V6_s2_CS.json               VALID   npts= 109346 frac(LfV>=0)=0.0000 maxLfV=-5e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s2_QA.json               INVALID npts= 264072 frac(LfV>=0)=0.0141 maxLfV=1.09  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s2_QF.json               INVALID npts= 562394 frac(LfV>=0)=0.0156 maxLfV=18.5  frac_outside_exact=0.2712 edge=0.007  [estimate reaches the test box: enlarge the box]
+ex51_V6_s2_QS.json               VALID   npts= 126558 frac(LfV>=0)=0.0000 maxLfV=-4.51e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s4_CF.json               VALID   npts= 456800 frac(LfV>=0)=0.0000 maxLfV=-1.62e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s4_CS.json               VALID   npts= 222634 frac(LfV>=0)=0.0000 maxLfV=-3.25e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s4_QA.json               VALID   npts= 455766 frac(LfV>=0)=0.0000 maxLfV=-2.67e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s4_QF.json               INVALID npts= 524044 frac(LfV>=0)=0.1211 maxLfV=34.3  frac_outside_exact=0.0083 edge=0.000
+ex51_V6_s4_QS.json               VALID   npts= 204184 frac(LfV>=0)=0.0000 maxLfV=-5.44e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s6_CF.json               VALID   npts= 344728 frac(LfV>=0)=0.0000 maxLfV=-1.07e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s6_CS.json               VALID   npts= 216748 frac(LfV>=0)=0.0000 maxLfV=-3.31e-05  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s6_QA.json               INVALID npts= 389572 frac(LfV>=0)=0.0009 maxLfV=0.616  frac_outside_exact=0.0000 edge=0.000
+ex51_V6_s6_QF.json               INVALID npts= 448120 frac(LfV>=0)=0.1226 maxLfV=145  frac_outside_exact=0.0449 edge=0.000
+ex51_V6_s6_QS.json               VALID   npts= 193212 frac(LfV>=0)=0.0000 maxLfV=-4.45e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s2_CF.json               VALID   npts= 476366 frac(LfV>=0)=0.0000 maxLfV=-3.01e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s2_CS.json               VALID   npts= 263086 frac(LfV>=0)=0.0000 maxLfV=-3.87e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s2_QA.json               INVALID npts=1000618 frac(LfV>=0)=0.2771 maxLfV=51.3  frac_outside_exact=0.3893 edge=0.032  [estimate reaches the test box: enlarge the box]
+ex52_V6_s2_QF.json               INVALID npts= 690988 frac(LfV>=0)=0.2044 maxLfV=228  frac_outside_exact=0.1693 edge=0.005  [estimate reaches the test box: enlarge the box]
+ex52_V6_s2_QS.json               INVALID npts= 500834 frac(LfV>=0)=0.0986 maxLfV=68.2  frac_outside_exact=0.3914 edge=0.039  [estimate reaches the test box: enlarge the box]
+ex52_V6_s4_CF.json               VALID   npts= 246058 frac(LfV>=0)=0.0000 maxLfV=-3.68e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s4_CS.json               VALID   npts= 246058 frac(LfV>=0)=0.0000 maxLfV=-3.68e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s4_QA.json               INVALID npts= 619382 frac(LfV>=0)=0.1173 maxLfV=21  frac_outside_exact=0.0216 edge=0.000
+ex52_V6_s4_QF.json               INVALID npts= 385528 frac(LfV>=0)=0.1106 maxLfV=25.5  frac_outside_exact=0.0191 edge=0.000
+ex52_V6_s4_QS.json               INVALID npts= 296146 frac(LfV>=0)=0.0018 maxLfV=0.402  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s6_CF.json               VALID   npts= 363058 frac(LfV>=0)=0.0000 maxLfV=-2.12e-05  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s6_CS.json               VALID   npts= 390080 frac(LfV>=0)=0.0000 maxLfV=-4.48e-06  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s6_QA.json               INVALID npts= 423232 frac(LfV>=0)=0.0556 maxLfV=6.71  frac_outside_exact=0.0002 edge=0.000
+ex52_V6_s6_QF.json               INVALID npts= 356064 frac(LfV>=0)=0.0814 maxLfV=23.5  frac_outside_exact=0.0000 edge=0.000
+ex52_V6_s6_QS.json               INVALID npts= 378064 frac(LfV>=0)=0.0832 maxLfV=20.4  frac_outside_exact=0.0016 edge=0.000
+vdp1_V6_s2_CF.json               VALID   npts= 868950 frac(LfV>=0)=0.0000 maxLfV=-8.32e-06  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s2_CS.json               VALID   npts= 796752 frac(LfV>=0)=0.0000 maxLfV=-8.17e-06  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s2_QA.json               VALID   npts= 573878 frac(LfV>=0)=0.0000 maxLfV=-1.53e-05  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s2_QF.json               INVALID npts= 843742 frac(LfV>=0)=0.0000 maxLfV=0.000201  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s2_QS.json               VALID   npts= 576612 frac(LfV>=0)=0.0000 maxLfV=-1.45e-05  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s4_CF.json               VALID   npts= 956362 frac(LfV>=0)=0.0000 maxLfV=-1.03e-05  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s4_CS.json               VALID   npts= 953082 frac(LfV>=0)=0.0000 maxLfV=-8.48e-06  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s4_QA.json               INVALID npts= 957436 frac(LfV>=0)=0.0001 maxLfV=0.000491  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s4_QF.json               INVALID npts= 954468 frac(LfV>=0)=0.0006 maxLfV=0.00313  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s4_QS.json               INVALID npts= 956290 frac(LfV>=0)=0.0003 maxLfV=0.00205  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s6_CF.json               VALID   npts= 957598 frac(LfV>=0)=0.0000 maxLfV=-1.11e-05  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s6_CS.json               VALID   npts= 951550 frac(LfV>=0)=0.0000 maxLfV=-8.59e-06  frac_outside_exact=0.0000 edge=0.000
+vdp1_V6_s6_QA.json               INVALID npts= 964402 frac(LfV>=0)=0.0064 maxLfV=0.0158  frac_outside_exact=0.0048 edge=0.000
+vdp1_V6_s6_QF.json               INVALID npts= 957426 frac(LfV>=0)=0.0058 maxLfV=0.0185  frac_outside_exact=0.0001 edge=0.000
+vdp1_V6_s6_QS.json               INVALID npts= 955504 frac(LfV>=0)=0.0005 maxLfV=0.00367  frac_outside_exact=0.0000 edge=0.000
